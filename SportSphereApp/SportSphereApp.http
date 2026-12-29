@@ -1,0 +1,6 @@
+@SportSphereApp_HostAddress = http://localhost:5171
+
+GET {{SportSphereApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
